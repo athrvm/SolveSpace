@@ -32,14 +32,12 @@ The instructions below run the frontend and backend directly on your computer, w
 
 ## 2. Clone the repository
 
-Replace `YOUR_GITHUB_USERNAME` and the repository name if necessary:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/SolveSpace.git
+git clone https://github.com/athrvm/SolveSpace.git
 cd SolveSpace
 ```
 
-The clone URL is a placeholder; replace it with your published repository's URL.
 
 ## 3. Install dependencies
 
